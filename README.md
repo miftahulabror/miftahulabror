@@ -1,6 +1,6 @@
 # Halo, saya Miftahul Abror
 
-Saya Mahasiswa Doktoral UI dan Developer pemula yang membuat aplikasi Windows dan Android yang bekerja tanpa internet, jadi dokumen dan rekaman tetap di perangkatmu.
+Saya Mahasiswa Doktoral UI dan Developer yang membuat aplikasi Windows dan Android yang bekerja tanpa internet, jadi dokumen dan rekaman tetap di perangkatmu.
 
 - **Abror PDF**: scan, tanda tangan, OCR, gabung, pisah, dan ubah PDF.
 - **AbrorQR & Label**: membuat QR Code, barcode, dan label produk, serta membaca kode.
